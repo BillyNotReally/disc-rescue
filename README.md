@@ -12,7 +12,7 @@ gaps as zeros), and a list of what is missing.
 
 **On Windows or a Mac?** Use [dvdisaster](https://github.com/speed47/dvdisaster/releases) instead: it has a window and buttons, and
 also goes on with the same disc in a second drive.
-[Step by step](https://memories.repair/guides/read-damaged-cd-dvd-dvdisaster?from=disc-rescue).
+[Step by step](https://memories.repair/guides/read-damaged-cd-dvd-dvdisaster?from=disc-rescue#windows).
 
 ## What it does
 

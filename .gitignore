@@ -1,0 +1,7 @@
+__pycache__/
+# never commit disc copies, raw reads or photos
+*.iso
+*.map
+*.bin
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]

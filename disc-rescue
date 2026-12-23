@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Run disc-rescue straight from the folder it was downloaded to. Needs only Python 3.8 or newer."""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))
+from discrescue.cli import main
+
+# The rebuild step starts helper processes, and on newer Pythons (3.14 on Linux, every Python on macOS and
+# Windows) each helper loads this file again. Without this check every helper would start a rescue of its own.
+if __name__ == '__main__':
+    main()
